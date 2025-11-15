@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Book App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h2>Contact Book App</h2>
+
+<form action="action.php" method="POST" onsubmit="return validateForm();">
+    <input type="text" name="name" id="name" placeholder="Enter Name"><br>
+    <input type="text" name="phone" id="phone" placeholder="Enter Phone"><br>
+    <input type="email" name="email" id="email" placeholder="Enter Email"><br>
+    <input type="text" name="address" id="address" placeholder="Enter Address"><br>
+
+    <select name="action">
+        <option value="add">Add Contact</option>
+        <option value="view">View Contacts</option>
+        <option value="update">Update Contact</option>
+        <option value="delete">Delete Contact</option>
+    </select><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
